@@ -38,8 +38,8 @@ With no browser, you can have:
    - Pollinations with a free Seed key: unlocks more
      models (GPT, Gemini, DeepSeek, etc.), 1 request
      every 5 seconds.
-3. **As a bonus, no browser needed: the PC's local LLM
-   (Muscle, Qwen) if the PC is on, and Muse herself as
+3. **As a bonus, no browser needed: a local LLM the user has
+   configured, if it is available, and Muse herself as
    the synthesis voice.** They are not AIs from the web,
    but they add different voices at no cost.
 
@@ -79,18 +79,16 @@ external voice today (Pollinations). To have 3 different
 external voices with no browser, you need at least one free
 key (Gemini, Groq or OpenRouter).
 
-## Global rule — check everywhere, in every chat
+## Source rule — check every available voice
 
-Max's decision, 2026-11-08: this rule applies to ALL
-chats, present and future, not just this skill. At every
-brainstorm, whatever the topic, the assistant tries to
-check everywhere:
+At every brainstorm, whatever the topic, the assistant tries
+to check every available voice:
 
 1. No browser first: Pollinations with no key, then
    Gemini / Groq / OpenRouter if a free key is installed.
 2. Muse herself, as synthesis and filtering voice.
-3. The PC's local LLM (Muscle, Qwen) if the PC is on.
-4. Browser only if Max asks for it explicitly:
+3. A local LLM the user has configured, if it is available.
+4. Browser only if the user explicitly asks for it:
    ChatGPT, Gemini web, Claude, Duck.ai.
 
 Each source is reported with what worked or not,
@@ -202,6 +200,6 @@ each round costs time and free quota.
 - [x] Pollinations anonymous: works, 2026-11-08
 - [x] LLM7 anonymous: dead (401), 2026-11-08
 - [x] Duck.ai by curl: blocked (challenge), 2026-11-08
-- [ ] Test with a real topic from Max, 3 voices
-- [ ] Test with a free key (Gemini or Groq), if Max wants it
-- [ ] Reviewed and approved by Max before any other use
+- [ ] Test with a real topic, 3 voices
+- [ ] Test with a free key (Gemini or Groq), if the user wants one
+- [ ] Review the results with the user before relying on them
